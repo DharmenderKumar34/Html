@@ -1,0 +1,91 @@
+/* *{
+    margin: 0;
+    padding: 0;
+} */
+ /* Css scroll bar */
+ p{
+    width: 200px;
+    height: 100px;
+    border: 2px solid red;
+    overflow: scroll;
+ }
+ /* Css Box Model */
+.Boxmodel{
+    width: 300px;
+    height: 200px;
+    background-color: aqua;
+    /* padding: 15px; */
+}
+input{
+    padding-left: 15px;
+    padding-top: 10px;
+    margin: 10px;
+}
+/* Css lists style type  */
+ul{
+    list-style-type: square;
+}
+ol{
+    list-style-type: number;
+}
+/* Css border */
+.border{
+    width: 300px;
+    height: 200px;
+    background-color: red;
+    border: 5px solid black;
+    border-radius: 15px;
+}
+/* Css link */
+a:link{
+    color: red;
+}
+a:hover{
+    color: blue;
+}
+a:active{
+    color: yellow;
+}
+a:visited{
+    color: green;
+}
+/* Css fonts */
+.font{
+    /* font-family: "Mozilla Headline", sans-serif; */
+    font-style: italic;
+    font-weight: bold;
+    color: red;
+    letter-spacing: 5px;
+    word-spacing: 2px;
+    /* text-indent: 50px; */
+    /* direction: ltr; */
+    text-align: center;
+    text-transform: uppercase;
+   
+}
+#first{
+    color: aqua;
+}
+/* Css background property */
+.backproperty{
+    width: 100%;
+    height: 100vh;
+    background-color: blue;
+    background-image: url("metalogo.png");
+    background-repeat: no-repeat;
+    background-size: 100%, 100%;
+    background-attachment: fixed;
+}
+.backproperty1{
+    width: 100%;
+    height: 100vh;
+    background-color: blue;
+    background-image: url("alphalogo.png");
+    background-repeat: no-repeat;
+    background-size: 100%, 100%;
+    background-attachment: fixed;
+}
+.backImg{
+    background-color: blue;
+    color: chartreuse;
+}
